@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<moduleset>
+  <repository type="git" name="github" href="https://github.com/" />
+
+  <cmake id="cmake-hello-world">
+    <branch repo="github" module="wtlin1228/cmake-hello-world.git" />
+  </cmake>
+</moduleset>
